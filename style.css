@@ -1,0 +1,116 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+#modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  width: min(420px, calc(100vw - 32px));
+  padding: 32px 28px 24px;
+  background: #fff;
+  color: #5082b7;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  font-family: "big-caslon-fb", serif;
+  font-size: 16px;
+  line-height: 1.5;
+  border: #5082b7 4px solid;
+}
+
+#modal p {
+  margin: 0;
+  /* Keep the line breaks from the generated text (e.g. the place name on its
+     own line); HTML would otherwise collapse them into spaces. */
+  white-space: pre-line;
+}
+
+#modal .modal-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-close {
+  font-family: sans-serif !important;
+}
+
+#modal .modal-close:hover {
+  background: rgba(80, 130, 183, 0.12);
+}
+
+.hidden {
+  display: none;
+}
+
+#compass {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 48px);
+  grid-template-rows: repeat(3, 36px);
+  gap: 4px;
+  padding: 8px;
+}
+
+#compass button {
+  border: #5082b7 2px solid;
+  background: #fff;
+  color: #5082b7;
+  font-family: sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+  font-family: "big-caslon-fb", serif !important;
+}
+
+#compass .north {
+  grid-area: 1 / 2;
+}
+#compass .west {
+  grid-area: 2 / 1;
+}
+#compass .east {
+  grid-area: 2 / 3;
+}
+#compass .south {
+  grid-area: 3 / 2;
+}
+
+#compass button:hover:not(:disabled),
+#compass button.active {
+  background: #5082b7;
+  color: #fff;
+}
+
+#compass button:focus-visible {
+  outline: 2px solid #5082b7;
+  outline-offset: 2px;
+}
+
+/* Can't grow this way and there's no existing cell to move onto. */
+#compass button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Generative Travelouge</title>
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+  <script src="libraries/p5.min.js"></script>
+  <script src="libraries/p5.sound.min.js"></script>
+  <link rel="stylesheet" href="https://use.typekit.net/bid6mab.css">
+</head>
+
+<body>
+  <div id="modal" class="hidden" role="dialog"></div>
+  <nav id="compass" aria-label="Move across the map">
+    <button type="button" data-key="ArrowUp" class="north" aria-label="Move north" title="North (↑)">North</button>
+    <button type="button" data-key="ArrowLeft" class="west" aria-label="Move west" title="West (←)">West</button>
+    <button type="button" data-key="ArrowRight" class="east" aria-label="Move east" title="East (→)">East</button>
+    <button type="button" data-key="ArrowDown" class="south" aria-label="Move south" title="South (↓)">South</button>
+  </nav>
+  <script type="module" src="sketch.js"></script>
+</body>
+
+</html>
